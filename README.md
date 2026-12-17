@@ -197,3 +197,25 @@ npm run dev             # Local development server on port 3000
 ---
 
 ## Team
+
+| # | GitHub Username | Profile Link |
+| :---: | :--- | :--- |
+| 1 | `@seif665` | [github.com/seif665](https://github.com/seif665) |
+| 2 | `@ahmedzaky74` | [github.com/ahmedzaky74](https://github.com/ahmedzaky74) |
+| 3 | `@cvzvt9whfc-png` | [github.com/cvzvt9whfc-png](https://github.com/cvzvt9whfc-png) |
+| 4 | `@ahmedhi853-dev` | [github.com/ahmedhi853-dev](https://github.com/ahmedhi853-dev) |
+| 5 | `@Ahmedelboghdadyy` | [github.com/Ahmedelboghdadyy](https://github.com/Ahmedelboghdadyy) |
+| 6 | `@Haneen-saad` | [github.com/Haneen-saad](https://github.com/Haneen-saad) |
+| 7 | `@raghadyousry137` | [github.com/raghadyousry137](https://github.com/raghadyousry137) |
+| 8 | `@mai-3ssam7` | [github.com/mai-3ssam7](https://github.com/mai-3ssam7) |
+| 9 | `@shadwaesam112-ctrl` | [github.com/shadwaesam112-ctrl](https://github.com/shadwaesam112-ctrl) |
+| 10 | `@HaneenRamadan01` | [github.com/HaneenRamadan01](https://github.com/HaneenRamadan01) |
+| 11 | `@Medo_Elsayed` | [github.com/Medo_Elsayed](https://github.com/Medo_Elsayed) |
+| 12 | `@me8553972_cmyk` | [github.com/me8553972_cmyk](https://github.com/me8553972_cmyk) |
+| 13 | `@samehsalama-ai` | [github.com/samehsalama-ai](https://github.com/samehsalama-ai) |
+| 14 | `@i-omar1` | [github.com/i-omar1](https://github.com/i-omar1) |
+| 15 | `@engahmedsabry327-lgtm` | [github.com/engahmedsabry327-lgtm](https://github.com/engahmedsabry327-lgtm) |
+| 16 | `@mazenshokry877-alt` | [github.com/mazenshokry877-alt](https://github.com/mazenshokry877-alt) |
+| 17 | `@elshazily` | [github.com/elshazily](https://github.com/elshazily) |
+| 18 | `@AbdelrahmanAli-lgtm` | [github.com/AbdelrahmanAli-lgtm](https://github.com/AbdelrahmanAli-lgtm) |
+| 19 | `@adam20070707wael-a11y` | [github.com/adam20070707wael-a11y](https://github.com/adam20070707wael-a11y) |
